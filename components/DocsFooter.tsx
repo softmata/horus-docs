@@ -77,17 +77,6 @@ export function DocsFooter() {
                 </Link>
               </li>
               <li>
-                <a
-                  href="https://marketplace.horus-registry.dev/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors inline-flex items-center gap-1"
-                >
-                  Registry
-                  <FiExternalLink className="w-3 h-3" />
-                </a>
-              </li>
-              <li>
                 <Link href="/concepts/goals" className="text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors">
                   Goals & Vision
                 </Link>

@@ -121,7 +121,7 @@ for (const file of walk(contentDir)) {
 // The hosts this site is served from. A link written the long way is still a
 // link to a route here, and is the form the project README uses.
 //
-// docs.horus-registry.dev used to be listed here as a second self-host, which is why this
+// The former docs hostname used to be listed here as a second self-host, which is why this
 // checker stayed green while every canonical tag on the site pointed at it — a hostname that
 // serves nothing. Keep this list to hosts that actually serve the docs, so the same class of
 // regression fails the check instead of passing it.
