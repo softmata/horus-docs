@@ -56,6 +56,25 @@ npm run verify:cpp      # -fsyntax-only against horus_cpp/include
 
 Visit `http://localhost:3009` to view the documentation.
 
+## Cloudflare Worker deployment
+
+The production Worker is `horus-docs`, serving `docs.horusrobotics.dev` with
+OpenNext. The checked-in Wrangler configuration preserves the static asset,
+Images, self-reference, and R2 incremental-cache bindings used by production.
+
+```bash
+npm ci
+npm run build:worker
+npm run preview:worker
+npm run deploy:worker
+```
+
+In Cloudflare Workers Builds, use `npm run build:worker` as the build command
+and `npm run deploy:worker` as the deploy command. The deploy command uploads
+prerendered pages to R2 before publishing the Worker. The explicit Next-version
+flag is required by this pinned OpenNext release's support check; the local
+Next build and Worker preview must pass before deployment.
+
 ## Content Structure
 
 ```
